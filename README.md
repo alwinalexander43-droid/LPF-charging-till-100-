@@ -64,3 +64,7 @@ and run the code above.
 
 ## Limits
 A simplified single-cell simulation, not a real phone or EV battery.
+
+## Why LFP has a plateau (the chemistry)
+
+we know this from  materials background, so here is the short version. LFP charges and discharges by a two-phase reaction: LiFePO₄ and FePO₄ exist side by side. While both phases are present, the potential is fixed (it can't change until one phase disappears), so the voltage stays flat. NMC works as a solid solution, where lithium content changes smoothly, so the voltage changes smoothly.
